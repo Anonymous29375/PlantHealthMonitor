@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tree Fern Health Monitor</title>
+    <meta http-equiv="refresh" content="5">
+    <style>
+        body {{ font-family: Arial; background: white; text-align: center; }}
+        .container {{ max-width: 700px; margin: 50px auto; }}
+        .card {{ background: white; padding: 20px; margin: 15px 0; border-radius: 10px; box-shadow: 0 0 10px grey; }}
+        h1, h2 {{ color: black; }}
+        .status {{ font-size: 22px; font-weight: bold; }}
+        .red {{ color: red; }}
+        .green {{ color: green; }}
+        .yellow {{ color: goldenrod; }}
+        table {{ margin: auto; width: 80%; border-collapse: collapse; }}
+        th, td {{ padding: 8px; border-bottom: 1px solid grey; }}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Plant Health Monitor</h1>
+
+        <div class="card">
+            <h2>Current Sensor Readings</h2>
+            <p><b>Soil Moisture:</b> {soil}</p>
+            <p><b>Light Level:</b> {light}</p>
+            <p><b>Temperature:</b> {temp}</p>
+            <p><b>Humidity:</b> {humidity}</p>
+        </div>
+
+        <div class="card">
+            <h2>Status</h2>
+            <p class="status {color}">{status}</p>
+        </div>
+
+        <div class="card">
+            <h2>Ideal Values for Tree Fern</h2>
+            <table>
+                <tr><th>Parameter</th><th>Min</th><th>Max</th></tr>
+                <tr><td>Soil Moisture</td><td>28000</td><td>40000</td></tr>
+                <tr><td>Light Level</td><td>25000</td><td>42000</td></tr>
+                <tr><td>Temperature (°C)</td><td>16</td><td>22</td></tr>
+                <tr><td>Humidity (%)</td><td>70</td><td>90</td></tr>
+            </table>
+        </div>
+
+        <div class="card">
+            <a href="/">Select Another Plant</a>
+        </div>
+    </div>
+</body>
+</html>
+
